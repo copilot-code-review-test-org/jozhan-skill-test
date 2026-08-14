@@ -1,0 +1,10 @@
+name: 'Copilot Setup Steps'
+
+on:
+  workflow_dispatch:
+
+jobs:
+  copilot-code-review:
+    runs-on: windows-latest
+    steps:
+      - run: echo "joe joe joe"
